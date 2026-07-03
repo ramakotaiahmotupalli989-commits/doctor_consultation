@@ -1,0 +1,46 @@
+name: medibook
+description: "MediBook — Doctor Booking & Teleconsultation App"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # ── State Management ──
+  flutter_riverpod: ^2.6.1
+
+  # ── Navigation ──
+  go_router: ^14.8.1
+
+  # ── Networking ──
+  dio: ^5.7.0
+
+  # ── Storage ──
+  flutter_secure_storage: ^9.2.4
+
+  # ── UI / Design ──
+  google_fonts: ^6.2.1
+  shimmer: ^3.0.0
+  cached_network_image: ^3.4.1
+  flutter_rating_bar: ^4.0.1
+
+  # ── Utilities ──
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
